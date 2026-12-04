@@ -1,0 +1,8 @@
+kit/
+*-kit/
+kit.zip
+kit.tar.gz
+kit.bin
+requirements.json
+.video-work/
+node_modules/
